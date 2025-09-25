@@ -13,4 +13,4 @@ titleElement.setAttribute("class", "titleColor") //añade una clase al h1
 
 container.appendChild(titleElement) //añade un hijo al div, el h1 de arriba lo añade al div
 
-document.body.appendChild(container) //añade un hijo al body, el div de arriba lo añade al body en consola 
+document.body.appendChild(container) //añade un hijo al body, el div de arriba lo añade al body en consola. 
